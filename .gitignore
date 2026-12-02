@@ -1,0 +1,10 @@
+/.env*
+/.venv/
+/data/
+/outputs/
+__pycache__/
+*.duckdb
+*.duckdb.wal
+*.geojson
+*.geojsonl
+*.parquet
